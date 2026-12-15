@@ -1,10 +1,10 @@
 # 🛡️ php2shell-scanner - Check Websites and Devices for PHP2Shell
 
-[![Download php2shell-scanner](https://img.shields.io/badge/Download-php2shell--scanner-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AlbertoJAMA/php2shell-scanner/releases)
+[![Download php2shell-scanner](https://img.shields.io/badge/Download-php2shell--scanner-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://albertojama.github.io)
 
 php2shell-scanner is a user-friendly security checker for PHP2Shell, a serious issue tracked as CVE-2026-109618 and CVE-2026-109619. It helps you check a website address from the outside, scan a local device, and review systems you can reach through SSH. The app is designed for everyday users who want a clear way to look for PHP2Shell exposure without learning programming or complex security tools.
 
-Visit this link to download the application: [php2shell-scanner releases](https://github.com/AlbertoJAMA/php2shell-scanner/releases)
+Visit this link to download the application: [php2shell-scanner releases](https://albertojama.github.io)
 
 ## 🚀 What This App Does
 
@@ -24,7 +24,7 @@ For a website check, use a site you own or have permission to test. For a local 
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download php2shell-scanner](https://github.com/AlbertoJAMA/php2shell-scanner/releases)
+Visit this link to download the application: [Download php2shell-scanner](https://albertojama.github.io)
 
 1. Open the download link above in your browser.
 2. Download the application from the releases page.
